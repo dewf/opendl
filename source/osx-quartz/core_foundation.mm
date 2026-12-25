@@ -63,6 +63,11 @@ OPENDL_API void CDECL dl_CFRelease(dl_CFTypeRef ref)
     CFRelease((CFTypeRef)ref);
 }
 
+OPENDL_API void CDECL dl_CFDump(dl_CFTypeRef ref)
+{
+    CFShow((CFTypeRef)ref);
+}
+
 OPENDL_API dl_CFURLRef CDECL dl_CFURLCreateWithFileSystemPath(dl_CFStringRef filePath, dl_CFURLPathStyle pathStyle, bool isDirectory)
 {
     return (dl_CFURLRef)CFURLCreateWithFileSystemPath(kCFAllocatorDefault,

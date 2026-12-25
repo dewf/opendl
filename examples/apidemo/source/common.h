@@ -2,7 +2,7 @@
 #define __COMMON_H__
 
 #include "../../../source/opendl.h"
-#include "../deps/openwl/source/openwl.h"
+#include "../deps/openwl/library/openwl.h"
 
 #define _USE_MATH_DEFINES
 #include <math.h>

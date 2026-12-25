@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#include "../deps/openwl/source/openwl.h"
+#include "../deps/openwl/library/openwl.h"
 #include "../../../source/opendl.h"
 
 #define _USE_MATH_DEFINES

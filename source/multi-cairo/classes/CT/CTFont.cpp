@@ -10,6 +10,7 @@ CTFontRef CTFont::defaultFont = new CTFont("LiberationSans", 12.0, NULL);
 static bool initCTFont() {
     pango_cairo_font_map_set_resolution((PangoCairoFontMap *)CTFont::defaultFontMap, 72.0);
     pango_cairo_context_set_resolution(CTFont::defaultPangoContext, 72.0);
+    return true;
 }
 static bool initalized = initCTFont();
 

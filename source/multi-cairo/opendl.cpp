@@ -83,6 +83,7 @@ OPENDL_API dl_CGAffineTransform CDECL dl_CGAffineTransformConcat(dl_CGAffineTran
 OPENDL_API int CDECL dl_Init(dl_PlatformOptions *options)
 {
     // nothing yet
+    return 0;
 }
 
 OPENDL_API void CDECL dl_Shutdown()
@@ -457,7 +458,7 @@ OPENDL_API void CDECL dl_CTFrameGetLineOrigins(dl_CTFrameRef frame, dl_CFRange r
 
 OPENDL_API dl_CFDictionaryRef CDECL dl_CTRunGetAttributes(dl_CTRunRef run)
 {
-    (dl_CFDictionaryRef)((CTRunRef)run)->getAttributes();
+    return (dl_CFDictionaryRef)((CTRunRef)run)->getAttributes();
 }
 
 OPENDL_API double CDECL dl_CTRunGetTypographicBounds(dl_CTRunRef run, dl_CFRange range, dl_CGFloat* ascent, dl_CGFloat* descent, dl_CGFloat* leading)

@@ -21,6 +21,8 @@ public:
             serif = dl_CTFontCreateWithFontDescriptor(fd, 120, NULL);
             // don't release fd, it was never retained separately from the array!
             dl_CFRelease(fdArray);
+        } else {
+            printf("!! problem loading font !!\n");
         }
         dl_CFRelease(url);
         dl_CFRelease(path);

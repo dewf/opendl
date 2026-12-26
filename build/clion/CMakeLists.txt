@@ -29,34 +29,6 @@ set(SOURCE_FILES
         "../../source/common/util.h"
         "../../source/common/util.cpp"
 
-#        "../../source/common/classes/CF/CFArray.h"
-#        "../../source/common/classes/CF/CFArray.cpp"
-#        "../../source/common/classes/CF/CFAttributedString.h"
-#        "../../source/common/classes/CF/CFAttributedString.cpp"
-#        "../../source/common/classes/CF/CFBoolean.h"
-#        "../../source/common/classes/CF/CFBoolean.cpp"
-#        "../../source/common/classes/CF/CFDictionary.h"
-#        "../../source/common/classes/CF/CFDictionary.cpp"
-#        "../../source/common/classes/CF/CFMisc.h"
-#        "../../source/common/classes/CF/CFMisc.cpp"
-#        "../../source/common/classes/CF/CFMutableArray.h"
-#        "../../source/common/classes/CF/CFMutableArray.cpp"
-#        "../../source/common/classes/CF/CFMutableAttributedString.h"
-#        "../../source/common/classes/CF/CFMutableAttributedString.cpp"
-#        "../../source/common/classes/CF/CFMutableDictionary.h"
-#        "../../source/common/classes/CF/CFMutableDictionary.cpp"
-#        "../../source/common/classes/CF/CFMutableString.h"
-#        "../../source/common/classes/CF/CFMutableString.cpp"
-#        "../../source/common/classes/CF/CFNumber.h"
-#        "../../source/common/classes/CF/CFNumber.cpp"
-#        "../../source/common/classes/CF/CFObject.h"
-#        "../../source/common/classes/CF/CFObject.cpp"
-#        "../../source/common/classes/CF/CFString.h"
-#        "../../source/common/classes/CF/CFString.cpp"
-#        "../../source/common/classes/CF/CFTypes.h"
-#        "../../source/common/classes/CF/CFURL.h"
-#        "../../source/common/classes/CF/CFURL.cpp"
-
         "../../source/multi-cairo/classes/CG/CGColor.cpp"
         "../../source/multi-cairo/classes/CG/CGColor.h"
 
@@ -93,6 +65,6 @@ set(SOURCE_FILES
 
 add_library(opendl SHARED ${SOURCE_FILES})
 
-add_subdirectory("../../deps/CFMinimal/build/clion/" "${CMAKE_CURRENT_BINARY_DIR}/cfminimal")
+add_subdirectory("../../deps/CFMinimal" "${CMAKE_CURRENT_BINARY_DIR}/cfminimal")
 
 target_link_libraries(opendl cfminimal ${CAIRO_LIBRARIES} ${PANGO_LIBRARIES} ${ICU_LIBRARIES})

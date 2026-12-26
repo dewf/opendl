@@ -19,7 +19,6 @@ set(SOURCE_FILES
 add_executable(apidemo ${SOURCE_FILES})
 
 add_subdirectory("../../../../build/clion" "${CMAKE_CURRENT_BINARY_DIR}/opendl") # 2nd arg is binary build dir
-add_subdirectory("../../deps/openwl/build/clion" "${CMAKE_CURRENT_BINARY_DIR}/openwl") # same as above
+add_subdirectory("../../deps/openwl/library" "${CMAKE_CURRENT_BINARY_DIR}/openwl") # same as above
 
-target_link_libraries(apidemo opendl openwl)
-
+target_link_libraries(apidemo opendl OpenWL)

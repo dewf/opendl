@@ -15,14 +15,13 @@ if(APPLE)
     set(CMAKE_OBJCXX_STANDARD_REQUIRED ON)
 endif()
 
-add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/../../../build" "${CMAKE_CURRENT_BINARY_DIR}/opendl_build")
-add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/../deps/openwl/library" "${CMAKE_CURRENT_BINARY_DIR}/openwl_build")
+add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/../.." "${CMAKE_CURRENT_BINARY_DIR}/opendl_build")
+add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/deps/openwl/library" "${CMAKE_CURRENT_BINARY_DIR}/openwl_build")
 
 if(WIN32)
     if(MSVC)
         message(STATUS "Configuring apidemo for Windows (MSVC)")
-        # TODO: migrate from examples/apidemo/build/msvc to platforms/windows.cmake
-        message(FATAL_ERROR "Windows CMake build is not yet migrated (see examples/apidemo/build/msvc)")
+        include(platforms/windows.cmake)
     else()
         message(FATAL_ERROR "Unsupported Windows compiler")
     endif()
@@ -44,7 +43,7 @@ endif()
 
 add_custom_command(TARGET apidemo POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_directory
-        "${CMAKE_CURRENT_SOURCE_DIR}/../_democontent"
+        "${CMAKE_CURRENT_SOURCE_DIR}/_democontent"
         "${APIDEMO_CONTENT_DEST}"
     COMMENT "Copying _democontent folder to output directory"
 )

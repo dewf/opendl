@@ -1,4 +1,4 @@
-set(OPENDL_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../source")
+set(OPENDL_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/source")
 
 set(OPENDL_PUBLIC_HEADERS
     "${OPENDL_SOURCE_DIR}/opendl.h"
@@ -68,7 +68,7 @@ pkg_check_modules(FREETYPE2 REQUIRED IMPORTED_TARGET freetype2)
 find_package(ICU REQUIRED COMPONENTS uc)
 
 if(NOT TARGET cfminimal)
-    add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/../deps/CFMinimal" "${CMAKE_CURRENT_BINARY_DIR}/cfminimal")
+    add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/deps/CFMinimal" "${CMAKE_CURRENT_BINARY_DIR}/cfminimal")
 endif()
 
 add_library(OpenDL SHARED ${OPENDL_SOURCES})

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 
 if(APPLE)
-    set(CMAKE_OSX_DEPLOYMENT_TARGET "14.6" CACHE STRING "Minimum macOS version")
+    set(CMAKE_OSX_DEPLOYMENT_TARGET "15.0" CACHE STRING "Minimum macOS version")
 endif()
 
 project(apidemo)
